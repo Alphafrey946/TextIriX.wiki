@@ -3,4 +3,4 @@
 
  Output as .csv file for analysis
 
- More than 80 texture feature thanks to open-source library [pyRadiomics](https://pyradiomics.readthedocs.io/en/latest/) 
+ More than 80 texture features thanks to open-source library [pyRadiomics](https://pyradiomics.readthedocs.io/en/latest/) 
